@@ -2,7 +2,7 @@
   "company": "RapterBot.com",
   "department": "executive",
   "domain": "rapterbot.com",
-  "frame_hash": "80b8a5c5efb745ba1d8922293e8e6ec824f7e3642c57869a410abcd9aa970313",
+  "frame_hash": "28e751e998e8b12c42a7d4bf1bf365b74dec6a5bb1d6576061d7f8ae2cf3453e",
   "kind": "release.started",
   "payload": {
     "source_commit": "9d9741044d7a0e9b7cac10877b4a1c67d4f267d0",
@@ -11,10 +11,10 @@
     "status": "running"
   },
   "payload_hash": "48225cbf60bd93c8c3e02ab7a588e6c75132abd0f0e9f983338b54628c79b7f0",
-  "prev": "e50a4c5098618e0ea757bada9f58a3fb0bf0bf0cc2ded0298e1aa18db3fcde01",
+  "prev": "80b8a5c5efb745ba1d8922293e8e6ec824f7e3642c57869a410abcd9aa970313",
   "run": "",
   "schema": "rapterbot-public-dogg/1",
-  "seq": 116,
-  "source_seq": 140,
-  "utc": "2026-11-27T14:08:32.477119+00:00"
+  "seq": 117,
+  "source_seq": 141,
+  "utc": "2026-12-01T19:19:28.165161+00:00"
 }

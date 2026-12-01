@@ -1,16 +1,16 @@
 {
   "exporter_version": "0.1.0",
-  "frame_count": 117,
-  "head": "80b8a5c5efb745ba1d8922293e8e6ec824f7e3642c57869a410abcd9aa970313",
+  "frame_count": 118,
+  "head": "28e751e998e8b12c42a7d4bf1bf365b74dec6a5bb1d6576061d7f8ae2cf3453e",
   "name": "RapterBot.com Public DOGG",
-  "private_checkpoint": "d9104af39088a75a1e01af9b26e949ed44ccea94b1aab2390e11197ae4ce8a3d",
+  "private_checkpoint": "9e9c3e37907d227709525501660f7df48047e55fc68bef92c830ee2240c2afbd",
   "private_release_commit": "9d9741044d7a0e9b7cac10877b4a1c67d4f267d0",
   "private_release_manifest": "063a8e8545cd7a645071079bd8f77a115f312818042085208e4f96b9ecc6e6c6",
   "private_release_tree": "82592890504ec27a0fa50e3328f1d7b958786d9c",
-  "private_seq": 140,
+  "private_seq": 141,
   "private_source_included": false,
   "rubric_sha256": "4ea2e3360dc5dc1efff997dfc606e647af0b64bc3662ff166dbfa76b1c8c7016",
   "schema": "rapterbot-public-dogg/1",
   "template_sha256": "e3fbfa9bfbc2ea2b0e5179daf2a0e06b45eecdd8062590ad9358b5b52d022519",
-  "updated_at": "2026-11-27T14:08:32.477119+00:00"
+  "updated_at": "2026-12-01T19:19:28.165161+00:00"
 }
