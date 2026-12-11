@@ -1,7 +1,7 @@
 {
   "company": "RapterBot.com",
   "domain": "rapterbot.com",
-  "frame_count": 118,
+  "frame_count": 119,
   "frames": [
     {
       "hash": "39ee8538bc7a2b77edd7b6d3a133f874dff01128c9b645b17a2fd272b31cd992",
@@ -828,20 +828,27 @@
       "path": "dogg/frames/000000000117.json",
       "seq": 117,
       "utc": "2026-12-01T19:19:28.165161+00:00"
+    },
+    {
+      "hash": "ec6f4cb77deb8af6a1aa27f18e34127a1ec6ac51c0ba04cd82368fdad08d4f16",
+      "kind": "release.started",
+      "path": "dogg/frames/000000000118.json",
+      "seq": 118,
+      "utc": "2026-12-11T01:23:46.184102+00:00"
     }
   ],
-  "head": "28e751e998e8b12c42a7d4bf1bf365b74dec6a5bb1d6576061d7f8ae2cf3453e",
-  "latest": "dogg/frames/000000000117.json",
+  "head": "ec6f4cb77deb8af6a1aa27f18e34127a1ec6ac51c0ba04cd82368fdad08d4f16",
+  "latest": "dogg/frames/000000000118.json",
   "privacy": {
     "allowlist_only": true,
     "customer_content_exported": false,
     "private_ip_exported": false
   },
-  "private_checkpoint": "9e9c3e37907d227709525501660f7df48047e55fc68bef92c830ee2240c2afbd",
+  "private_checkpoint": "6d0fd8c98d67fc327733f14f120daf5940b7b3a1ee78dfaabd4c5fcce690d860",
   "rubric_hash": "4ea2e3360dc5dc1efff997dfc606e647af0b64bc3662ff166dbfa76b1c8c7016",
   "schema": "rapterbot-public-dogg-manifest/1",
-  "updated_at": "2026-12-01T19:19:28.165161+00:00",
-  "window_end": 117,
+  "updated_at": "2026-12-11T01:23:46.184102+00:00",
+  "window_end": 118,
   "window_prev": "0000000000000000000000000000000000000000000000000000000000000000",
   "window_start": 0
 }
